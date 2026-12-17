@@ -1,0 +1,18 @@
+.moon-card { width: 100%; height: 100%; display: flex; flex-direction: column;
+  justify-content: space-between; font-family: "Jost", sans-serif; color: #000; box-sizing: border-box; }
+.row { display: flex; align-items: flex-start; gap: 3%; }
+.row.top { padding-bottom: 2.2vh; border-bottom: 2px dashed currentColor; }
+.row.bottom { padding-top: 2.2vh; border-top: 2px dashed currentColor; }
+.stat { flex: 1; border-left: 6px solid #000; padding-left: 1.6vw; }
+.stat.main { flex: 2; border-left: none; padding-left: 0; }
+.big { font-size: 8.5vh; font-weight: 700; line-height: 1; }
+.mid { font-size: 5.6vh; font-weight: 700; line-height: 1.05; }
+.small { font-size: 2.8vh; letter-spacing: .04em; margin-top: .6vh; }
+.strip { display: flex; justify-content: space-between; align-items: center; flex: 1; }
+.col { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 1.4vh; }
+.moon svg { width: 11vw; height: 11vw; max-height: 22vh; max-width: 22vh; }
+.date { font-size: 2.6vh; padding: .3vh 1vw; border-radius: 2vh; }
+.label { font-size: 2.3vh; text-align: center; padding: .3vh 1vw; border-radius: 1vh; }
+.today { background: #000; color: #fff; font-weight: 700; }
+.footer { display: flex; justify-content: space-between; font-size: 2.6vh;
+  border: 2px solid #000; padding: .8vh 1.5vw; margin-top: 1.6vh; }

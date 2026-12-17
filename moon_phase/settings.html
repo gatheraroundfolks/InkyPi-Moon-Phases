@@ -1,0 +1,24 @@
+<div class="form-group">
+    <label for="hemisphere" class="form-label">Hemisphere</label>
+    <select id="hemisphere" name="hemisphere" class="form-input">
+        <option value="north">Northern (lit side grows on the right)</option>
+        <option value="south">Southern (lit side grows on the left)</option>
+    </select>
+</div>
+
+<div class="form-group">
+    <label for="dataSource" class="form-label">Data source</label>
+    <select id="dataSource" name="dataSource" class="form-input">
+        <option value="calculated">Calculated on the device (offline, no key)</option>
+        <option value="usno">US Naval Observatory API (free, no key; falls back to calculated)</option>
+    </select>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    if (loadPluginSettings) {
+        document.getElementById('hemisphere').value = pluginSettings.hemisphere || 'north';
+        document.getElementById('dataSource').value = pluginSettings.dataSource || 'calculated';
+    }
+});
+</script>

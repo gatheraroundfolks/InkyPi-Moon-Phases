@@ -1,0 +1,47 @@
+{% extends "plugin.html" %}
+
+{% block content %}
+<div class="moon-card">
+  <div class="row top">
+    <div class="stat main">
+      <div class="big">{{ phase_name }}</div>
+      <div class="small">Current Phase</div>
+    </div>
+    <div class="stat">
+      <div class="mid">{{ illumination }}</div>
+      <div class="small">Moon Illumination</div>
+    </div>
+    <div class="stat">
+      <div class="mid">{{ age }}</div>
+      <div class="small">Lunar Age (days)</div>
+    </div>
+  </div>
+
+  <div class="strip">
+    {% for c in columns %}
+    <div class="col">
+      <div class="date {{ 'today' if c.today }}">{{ c.date }}</div>
+      <div class="moon">{{ c.svg }}</div>
+      <div class="label {{ 'today' if c.today }}">{{ c.label }}</div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="row bottom">
+    <div class="stat main">
+      <div class="mid">{{ next_phase_name }}</div>
+      <div class="small">Next Phase ({{ next_phase_date }})</div>
+    </div>
+    <div class="stat">
+      <div class="mid">{{ next_full }}</div>
+      <div class="small">Next Full Moon</div>
+    </div>
+    <div class="stat">
+      <div class="mid">{{ next_new }}</div>
+      <div class="small">Next New Moon</div>
+    </div>
+  </div>
+
+  <div class="footer"><span>Lunar Calendar</span><span>Moon Phases</span></div>
+</div>
+{% endblock %}
